@@ -6,7 +6,7 @@ A modern, responsive personal portfolio website showcasing my journey as a MERN 
 
 ## 🌟 Live Demo
 
-🔗 **[View Live Portfolio](https://hasanutshob.netlify.app/)** _(Replace with your actual deployment URL)_
+🔗 **[View Live Portfolio](https://hasanutshob.netlify.app/)**
 
 ## 👨‍💻 About Me
 
